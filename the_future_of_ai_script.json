@@ -1,0 +1,42 @@
+{
+  "videoTitle": "The Future of AI",
+  "totalDurationSeconds": 30,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "visualDescription": "A futuristic city skyline at dawn, with sleek, clean architecture and flying vehicles, suggesting advanced technology and a new era. Gentle light illuminates the scene.",
+      "narration": "Artificial Intelligence is no longer a concept of tomorrow; it's shaping our present and defining our future.",
+      "estimatedDurationSeconds": 5
+    },
+    {
+      "sceneNumber": 2,
+      "visualDescription": "Close-up of a diverse group of people interacting seamlessly with holographic interfaces and smart devices, showing AI integrated into daily life. They appear engaged and effortlessly productive.",
+      "narration": "From automating mundane tasks to powering groundbreaking discoveries, AI's influence is expanding rapidly across every industry.",
+      "estimatedDurationSeconds": 5
+    },
+    {
+      "sceneNumber": 3,
+      "visualDescription": "A medical professional examining intricate 3D models of human organs on a transparent screen, aided by AI diagnostics. Focus on precision and innovation in healthcare.",
+      "narration": "In healthcare, AI will revolutionize diagnostics, personalize treatments, and accelerate drug discovery, saving countless lives.",
+      "estimatedDurationSeconds": 5
+    },
+    {
+      "sceneNumber": 4,
+      "visualDescription": "A high-tech factory floor with advanced robots collaborating with human technicians, emphasizing efficiency, safety, and a harmonious human-robot working environment.",
+      "narration": "Industries will see unprecedented efficiency through AI-driven automation, optimizing supply chains and enhancing productivity.",
+      "estimatedDurationSeconds": 5
+    },
+    {
+      "sceneNumber": 5,
+      "visualDescription": "A student wearing smart glasses interacting with an immersive educational environment, possibly with an AI tutor appearing as a hologram, highlighting personalized learning.",
+      "narration": "Education will transform, offering personalized learning experiences tailored to individual needs and maximizing human potential.",
+      "estimatedDurationSeconds": 5
+    },
+    {
+      "sceneNumber": 6,
+      "visualDescription": "An artistic representation of a neural network glowing with interconnected nodes, symbolizing intelligence, growth, and endless possibilities, evolving into a brighter, more complex form.",
+      "narration": "The future of AI holds immense promise, offering solutions to our greatest challenges and ushering in an era of innovation and progress.",
+      "estimatedDurationSeconds": 5
+    }
+  ]
+}
